@@ -1,6 +1,6 @@
 /* Nurse퀸 — 인터넷이 없어도 열리게 한다. 인터넷이 되면 늘 새 파일을 받고, 안 될 때만 받아 둔 것을 쓴다. */
-const CACHE = 'nurse-queen-0.1.2612212221';
-const CORE = ["./", "./med-data.js?v=08ad0fdec2", "./manifest.json", "./icons/icon-192.png", "./fonts/PretendardVariable.woff2", "./fonts/Paperlogy-4Regular.woff2", "./fonts/Paperlogy-7Bold.woff2", "./fonts/Paperlogy-8ExtraBold.woff2", "./fonts/Paperlogy-9Black.woff2"];
+const CACHE = 'nurse-queen-0.1.2612212325';
+const CORE = ["./", "./med-data.js?v=5155247a3f", "./manifest.json", "./icons/icon-192.png", "./fonts/PretendardVariable.woff2", "./fonts/Paperlogy-4Regular.woff2", "./fonts/Paperlogy-7Bold.woff2", "./fonts/Paperlogy-8ExtraBold.woff2", "./fonts/Paperlogy-9Black.woff2"];
 self.addEventListener('install', e=>{
   e.waitUntil(caches.open(CACHE).then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()));
 });
